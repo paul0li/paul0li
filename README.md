@@ -12,7 +12,7 @@ The greater part of my work is private and cannot be shown here. It includes
 - a **guarded browser agent** in the spirit of Claude in Chrome, an MCP server through which my local agents use my own browser only on allow-listed sites, with the rules enforced in code rather than in the prompt, and
 - **[Tramuda](https://tramuda.cl)**, a marketplace for upcycled fashion where I am the sole engineer, with a backend I wrote in Go and the infrastructure and deployment pipeline I maintain.
 
-The repositories pinned below are smaller projects of my own, kept public so that the code can speak for itself.
+The repositories pinned below are smaller projects of my own.
 
 ### Stack
 
