@@ -26,7 +26,7 @@ YLAI Fellow 2025. Two years of competitive programming, which keeps me in the ha
 
 ### Interests
 
-I love the arts in all their forms, from poetry, literature and film to dance and video games, and theater most of all. I also like to write and to think about the world around me.
+I love the arts in all their forms, from poetry, literature and film to dance and video games, and theater most of all. I also like to write.
 
 ### Contact
 
