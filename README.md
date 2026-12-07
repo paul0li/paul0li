@@ -24,6 +24,10 @@ Python, Go, TypeScript, JavaScript, SQL, Bash, FastAPI, Node.js, AWS (EC2, ECS, 
 
 YLAI Fellow 2025. Two years of competitive programming, which keeps me in the habit of writing code by hand.
 
+### Interests
+
+I love the arts in all their forms, from poetry, literature and film to dance and video games, and theater most of all. I also like to write and to think about the world around me.
+
 ### Contact
 
 [pcjorquerabz@gmail.com](mailto:pcjorquerabz@gmail.com) · [LinkedIn](https://linkedin.com/in/paula-jorquera)
