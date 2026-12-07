@@ -4,11 +4,12 @@ I am an **AI-native engineer** working as a solutions architect, and what I care
 
 ### Work
 
-The greater part of my work belongs to clients and cannot be shown here. It includes
+The greater part of my work is private and cannot be shown here. It includes
 
 - an **adaptive e-learning system** that builds personalized courses for students in higher education,
 - a system for **insurance arbitrage**,
-- **ETL pipelines** that process around twelve million records a day, and
+- **ETL pipelines** that process around twelve million records a day,
+- a **guarded browser agent** in the spirit of Claude in Chrome, an MCP server through which my local agents use my own browser only on allow-listed sites, with the rules enforced in code rather than in the prompt, and
 - **[Tramuda](https://tramuda.cl)**, a marketplace for upcycled fashion where I am the sole engineer, with a backend I wrote in Go and the infrastructure and deployment pipeline I maintain.
 
 The repositories pinned below are smaller projects of my own, kept public so that the code can speak for itself.
@@ -19,7 +20,9 @@ Python, Go, TypeScript, JavaScript, SQL, Bash, FastAPI, Node.js, AWS (EC2, ECS, 
 
 ### Education
 
-I study Computer Science Engineering at the Universidad de Chile. I was a YLAI Fellow in 2025. I also practice competitive programming, which I have done for two years, as a way of keeping the habit of writing code by hand.
+**B.Sc. in Computer Science & Engineering**, Universidad de Chile, expected 2027
+
+YLAI Fellow 2025. Two years of competitive programming, which keeps me in the habit of writing code by hand.
 
 ### Contact
 
