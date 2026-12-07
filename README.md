@@ -1,6 +1,6 @@
 ## Paula Jorquera
 
-I am an **AI-native engineer** working as a solutions architect, and what I care about most is carrying a solution **from end to end**, from the first conversation with a client to the system running in production. Within that work I have become preoccupied with one question in particular, namely how to make AI coding systems reliable enough that one can predict what they will produce. In practice this has meant designing agent-based development workflows in which every stage passes through **guardrails, hooks and automated review**, and ends with a human audit.
+I am an **AI-native engineer** working as a solutions architect, and what I care about most is carrying a solution **from end to end**. Within that work I have become more and more obsessed with how to make AI coding systems reliable enough that one can predict what they will produce.
 
 ### Work
 
@@ -15,11 +15,7 @@ The repositories pinned below are smaller projects of my own, kept public so tha
 
 ### Stack
 
-- **Languages:** Python, Go, TypeScript, JavaScript, SQL, Bash
-- **Backend:** FastAPI, Node.js
-- **Cloud and infrastructure:** AWS (EC2, ECS, S3, Lambda, Bedrock), Oracle Cloud, Cloudflare, Linux, Docker, GitHub Actions
-- **Data:** PostgreSQL, pgvector, Redshift, Airflow
-- **AI agents:** Claude Code, MCP
+Python, Go, TypeScript, JavaScript, SQL, Bash, FastAPI, Node.js, AWS (EC2, ECS, S3, Lambda, Bedrock), Oracle Cloud, Cloudflare, Linux, Docker, GitHub Actions, PostgreSQL, pgvector, Supabase, TimescaleDB, Redshift, Airflow, Claude Code, Codex, opencode, Grok, Hermes, MCP
 
 ### Education
 
